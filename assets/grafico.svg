@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<rect width="760" height="380" rx="18" fill="#0d0a1a"/>
+<text x="40" y="42" fill="#f4f6fb" font-family="sans-serif" font-size="19" font-weight="700">Monthly commute cost by mode (demo: 12 km, 22 days)</text>
+<rect x="48.0" y="223.6" width="97.3" height="96.4" rx="8" fill="#a78bfa"/>
+<text x="96.7" y="215.6" fill="#a78bfa" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$466</text>
+<text x="96.7" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">car</text>
+<rect x="161.3" y="279.1" width="97.3" height="40.9" rx="8" fill="#38bdf8"/>
+<text x="210.0" y="271.1" fill="#a78bfa" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$198</text>
+<text x="210.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">bus</text>
+<rect x="274.7" y="274.5" width="97.3" height="45.5" rx="8" fill="#a78bfa"/>
+<text x="323.3" y="266.5" fill="#a78bfa" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$220</text>
+<text x="323.3" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">metro</text>
+<rect x="388.0" y="314.5" width="97.3" height="5.5" rx="8" fill="#38bdf8"/>
+<text x="436.7" y="306.5" fill="#a78bfa" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$26</text>
+<text x="436.7" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">bike</text>
+<rect x="501.3" y="316.0" width="97.3" height="4.0" rx="8" fill="#a78bfa"/>
+<text x="550.0" y="308.0" fill="#a78bfa" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$0</text>
+<text x="550.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">walk</text>
+<rect x="614.7" y="80.0" width="97.3" height="240.0" rx="8" fill="#38bdf8"/>
+<text x="663.3" y="72.0" fill="#a78bfa" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$1162</text>
+<text x="663.3" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">rideshare</text>
+</svg>
